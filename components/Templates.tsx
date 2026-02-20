@@ -29,10 +29,10 @@ export function Templates() {
         {/* Comparison Cards */}
         <div className="flex flex-col md:flex-row gap-4 items-center justify-center relative w-full">
           {/* Card 1 */}
-          <div className="flex flex-col items-center justify-center flex-1 py-[160px] px-8 relative rounded-[28px] overflow-hidden min-h-[460px] w-full bg-[#201d1c]">
-            <div className="absolute inset-0 pointer-events-none opacity-40 mix-blend-overlay">
+          <div className="flex flex-col items-center justify-center flex-1 py-[160px] px-8 relative rounded-[28px] overflow-hidden h-[380px] w-full">
+            <div className="absolute inset-0 pointer-events-none">
               <Image
-                src="/images/template1.png"
+                src="https://framerusercontent.com/images/EhBnCieO0c1Ukwm8ddezSzvlwPc.png?scale-down-to=512&width=1056&height=762"
                 alt="Template 01 Background"
                 fill
                 className="object-cover"
@@ -71,10 +71,10 @@ export function Templates() {
           </div>
 
           {/* Card 2 */}
-          <div className="flex flex-col items-center justify-center flex-1 py-[160px] px-8 relative rounded-[28px] overflow-hidden min-h-[460px] w-full bg-[#1e1c1b]">
-            <div className="absolute inset-0 pointer-events-none opacity-40 mix-blend-overlay">
+          <div className="flex flex-col items-center justify-center flex-1 py-[160px] px-8 relative rounded-[28px] overflow-hidden h-[380px] w-full">
+            <div className="absolute inset-0 pointer-events-none">
               <Image
-                src="/images/template2.png"
+                src="https://framerusercontent.com/images/OX3H8eSRqaFBsMwnXROVH9bRFU.png?scale-down-to=512&width=1064&height=768"
                 alt="Template 02 Background"
                 fill
                 className="object-cover"

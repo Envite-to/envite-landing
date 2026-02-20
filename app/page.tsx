@@ -12,9 +12,11 @@ export default function Home() {
       <div className="bg-[#fcf6ef]">
         <WhoWeAre />
         <Services />
-        <HowWeWork />
-        <Templates />
         <Testimonial />
+      </div>
+      <HowWeWork />
+      <div className="bg-[#fcf6ef]">
+        <Templates />
       </div>
     </main>
   );
