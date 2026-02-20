@@ -1,15 +1,54 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Color Palette from Figma */
+  --color-graphite: #2b180a;
+  --color-merino: #f6f0e9;
+  --color-squirrel: #94877c;
+  --color-vista-white: #faf6f2;
+  --color-dawn-pink: #efe7dd;
+  --color-white: #ffffff;
+
+  --background: var(--color-merino);
+  --foreground: var(--color-graphite);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  --color-graphite: var(--color-graphite);
+  --color-merino: var(--color-merino);
+  --color-squirrel: var(--color-squirrel);
+  --color-vista-white: var(--color-vista-white);
+  --color-dawn-pink: var(--color-dawn-pink);
+
   --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-halant);
   --font-mono: var(--font-geist-mono);
+
+  --animate-marquee: marquee var(--duration) infinite linear;
+  --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+
+    to {
+      transform: translateX(calc(-100% - var(--gap)));
+    }
+  }
+
+  @keyframes marquee-vertical {
+    from {
+      transform: translateY(0);
+    }
+
+    to {
+      transform: translateY(calc(-100% - var(--gap)));
+    }
+  }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,6 +56,10 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
